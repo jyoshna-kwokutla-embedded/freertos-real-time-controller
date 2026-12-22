@@ -1,5 +1,7 @@
 # FreeRTOS Real-Time Controller
 
+[![tests](https://github.com/jyoshna-kwokutla-embedded/freertos-real-time-controller/actions/workflows/tests.yml/badge.svg)](https://github.com/jyoshna-kwokutla-embedded/freertos-real-time-controller/actions/workflows/tests.yml)
+
 Real-time embedded controller firmware structure with three prioritized tasks: periodic sensor sampling, queue-based data transfer, and UART transmission. A low-priority health task provides an LED heartbeat for system liveness monitoring.
 
 ## Hardware and Tools
