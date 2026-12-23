@@ -48,3 +48,11 @@ python3 -m unittest test_controller_simulation -v
 ## Status
 
 Started December 2026. Status: in development — PC simulation complete, STM32 FreeRTOS port next, followed by ADC/DMA integration and oscilloscope timing measurement.
+
+## Hardware Design
+
+Custom 2-layer PCB designed in Altium Designer: STM32F411CEU6, BME280 I2C sensor, USB-C 5 V input with AMS1117-3.3 regulator, 8 MHz crystal, UART and SWD headers, reset/boot buttons, heartbeat LED.
+
+Schematic, PCB layout, 3D board render (render, not a photograph), and bill of materials are in the `Hardware/` folder.
+
+Status: board designed and routed; fabrication and bring-up pending.
